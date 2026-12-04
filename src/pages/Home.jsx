@@ -13,7 +13,6 @@ function Home() {
       <About/>
       <Services/>
       <Courses/>
-      <ResourcesBanner/>
       <Disclaimer/>
       <Faq/>
     </>

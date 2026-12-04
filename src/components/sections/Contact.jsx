@@ -31,12 +31,9 @@ const CONTACT_LINKS = [
   },
 ];
 
-const CONSULTATION_OPTIONS = ["Opción 1", "Opción 2", "Opción 3"];
-
 const INITIAL_FORM = {
   nombre: "",
   email: "",
-  motivo: "",
   mensaje: "",
 };
 
@@ -123,24 +120,6 @@ function Contact() {
               />
             </label>
           </div>
-          <label>
-            Motivo de consulta
-            <select
-              name="motivo"
-              value={formData.motivo}
-              onChange={handleChange}
-              required
-            >
-              <option value="" disabled>
-                Seleccioná una opción
-              </option>
-              {CONSULTATION_OPTIONS.map((option) => (
-                <option key={option} value={option}>
-                  {option}
-                </option>
-              ))}
-            </select>
-          </label>
           <label>
             Mensaje
             <textarea

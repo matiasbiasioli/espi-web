@@ -75,6 +75,10 @@
   margin-bottom: var(--space-sm);
 }
 
+.team-member__photo--bw img {
+  filter: grayscale(1);
+}
+
 @media (max-width: 768px) {
   .team-member,
   .team-member--reverse {

@@ -1,14 +1,22 @@
 import "./TeamMember.css";
 
-function TeamMember({ name, role, badge, bio, image, reverse }) {
+function TeamMember({ name, role, badge, bio, image, grayscale, reverse }) {
   // Misma técnica que CourseCard: la ruta de la imagen viene del JSON
   const imageUrl = image
     ? new URL(`../../assets/images/${image}`, import.meta.url).href
     : null;
 
   return (
-    <article className={reverse ? "team-member team-member--reverse" : "team-member"}>
-      <div className="team-member__photo">
+    <article
+      className={reverse ? "team-member team-member--reverse" : "team-member"}
+    >
+      <div
+        className={
+          grayscale
+            ? "team-member__photo team-member__photo--bw"
+            : "team-member__photo"
+        }
+      >
         {imageUrl ? <img src={imageUrl} alt={name} /> : <span>Foto</span>}
       </div>
 

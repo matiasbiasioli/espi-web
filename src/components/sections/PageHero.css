@@ -11,7 +11,7 @@
 }
 
 .page-hero__eyebrow {
-  font-size: var(--text-sm);
+  font-size: 1.5rem;
   font-style: italic;
   color: var(--color-yellow);
   margin-bottom: var(--space-xs);
