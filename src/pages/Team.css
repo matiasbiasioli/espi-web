@@ -4,7 +4,7 @@
 }
 
 .team-page__intro {
-  max-width: 720px;
+  max-width: 100%;
   font-size: var(--text-lg);
   color: var(--color-text-muted);
 }

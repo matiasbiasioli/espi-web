@@ -33,4 +33,7 @@
   .page-hero__title {
     font-size: var(--text-3xl);
   }
+  .page-hero__eyebrow {
+    font-size: 1.25rem; /* 20px */
+  }
 }

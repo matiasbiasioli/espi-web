@@ -76,3 +76,17 @@ button {
   margin: 0 auto;
   padding: 0 var(--space-md);
 }
+
+/* ---- Textos largos justificados (solo en pantallas anchas) ---- */
+@media (min-width: 769px) {
+  .team-page__intro,
+  .team-member__bio,
+  .about__paragraph,
+  .services-detail__intro,
+  .accordion-panel p,
+  .institutional-teamwork__text {
+    text-align: justify;
+    hyphens: none; /* sin cortar palabras con guion */
+    text-wrap: pretty; /* acomoda los renglones para evitar palabras sueltas */
+  }
+}
