@@ -8,23 +8,39 @@
 }
 
 .navbar__link {
+  position: relative;
   font-family: var(--font-body);
   font-size: var(--text-sm);
   font-weight: 500;
   color: var(--color-text);
   padding: var(--space-xs) 0;
-  border-bottom: 2px solid transparent;
-  transition:
-    border-color 0.2s ease,
-    color 0.2s ease;
+  transition: color 0.2s ease;
 }
 
 .navbar__link:hover {
   color: var(--color-bg-dark);
 }
 
-.navbar__link--active {
-  border-bottom-color: var(--color-yellow);
+/* Barra animada debajo del link: arranca "cerrada" (ancho 0) */
+.navbar__link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 2px;
+  background-color: var(--color-yellow);
+  transform: scaleX(0);
+  transform-origin: right; /* al salir el mouse, se retira hacia la derecha */
+  transition: transform 0.3s ease;
+}
+
+/* Al pasar el mouse crece desde la izquierda; la página activa la mantiene abierta */
+.navbar__link:hover::after,
+.navbar__link:focus-visible::after,
+.navbar__link--active::after {
+  transform: scaleX(1);
+  transform-origin: left;
 }
 
 /* ---- Botón hamburguesa ---- */
@@ -133,6 +149,15 @@
 .navbar__link--cta:hover {
   background-color: var(--color-text);
   color: var(--color-white);
+}
+.navbar__link--cta::after {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .navbar__link::after {
+    transition: none;
+  }
 }
 
 @media (max-width: 768px) {
