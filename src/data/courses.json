@@ -4,20 +4,20 @@
     "title": "Microdosis y hábitos",
     "tag": "Taller",
     "description": "Descripción",
-    "image": "curso-microdosis.png"
+    "icon": "mushroom"
   },
   {
     "id": "meditacion-vida-cotidiana",
     "title": "Meditación y vida cotidiana",
     "tag": "Taller",
     "description": "Descripción",
-    "image": "curso-meditacion.png"
+    "icon": "meditation"
   },
   {
     "id": "macrodosis-terapeutica",
     "title": "Macrodosis terapéutica",
     "tag": "Taller",
     "description": "Descripción",
-    "image": "curso-macrodosis.png"
+    "icon": "leaves"
   }
 ]

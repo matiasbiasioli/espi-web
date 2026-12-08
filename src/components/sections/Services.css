@@ -4,8 +4,10 @@
 }
 
 .services__box {
-  background-color: var(--color-bg-dark);
-  color: var(--color-white);
+  background-color: var(--color-white);
+  color: var(--color-bg-dark);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-md);
   border-radius: var(--radius-lg);
   padding: var(--space-2xl) 0;
 }
@@ -14,7 +16,7 @@
   font-family: var(--font-heading);
   font-size: var(--text-3xl);
   font-weight: 700;
-  color: var(--color-white);
+  color: var(--color-bg-dark);
   margin-bottom: var(--space-sm);
 }
 
@@ -22,7 +24,7 @@
 .services__intro {
   max-width: 100%;
   font-size: var(--text-lg);
-  color: var(--color-white);
+  color: var(--color-bg-dark);
   opacity: 0.8;
   margin-bottom: var(--space-md);
 }
@@ -39,17 +41,17 @@
   align-items: center;
   gap: var(--space-xs);
   padding: var(--space-xs) var(--space-sm);
-  border: 1px solid rgba(255, 255, 255, 0.25);
+  border: 1px solid rgba(32, 35, 30, 0.2);
   border-radius: var(--radius-full);
   font-size: var(--text-sm);
-  color: var(--color-white);
+  color: var(--color-bg-dark);
 }
 
 .services__tags svg {
   width: 18px;
   height: 18px;
   flex-shrink: 0;
-  color: var(--color-sage);
+  color: var(--color-olive);
 }
 
 /* Lista de filas, una debajo de otra */
@@ -65,10 +67,10 @@
   align-items: center;
   gap: var(--space-md);
   padding: var(--space-sm) var(--space-md);
-  background-color: rgba(255, 255, 255, 0.07);
-  border: 1px solid rgba(255, 255, 255, 0.14);
+  background-color: var(--color-bg);
+  border: 1px solid var(--color-border);
   border-radius: var(--radius-lg); /* probá var(--radius-full) para forma de píldora */
-  color: var(--color-white);
+  color: var(--color-bg-dark);
   transition:
     background-color 0.25s ease,
     border-color 0.25s ease,
@@ -84,7 +86,7 @@
 }
 
 .services__row:focus-visible {
-  outline: 2px solid var(--color-yellow);
+  outline: 2px solid var(--color-olive-dark);
   outline-offset: 3px;
 }
 
@@ -140,7 +142,7 @@
   flex-shrink: 0;
   font-size: var(--text-base);
   font-weight: 500;
-  color: var(--color-yellow);
+  color: var(--color-olive-dark);
   transition: color 0.25s ease;
 }
 
