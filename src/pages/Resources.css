@@ -1,0 +1,11 @@
+.resources-page {
+  padding: var(--space-2xl) 0;
+  background-color: var(--color-bg);
+}
+
+/* Se acomoda sola: 3 columnas en escritorio, 2 en tablet, 1 en celular */
+.resources-page__grid {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xl);
+}

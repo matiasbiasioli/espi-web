@@ -1,0 +1,93 @@
+/* Tarjeta horizontal: video a la izquierda, texto a la derecha */
+.video-card {
+  display: grid;
+  grid-template-columns: 7fr 5fr; /* el video ocupa un poco más de la mitad */
+  align-items: start;             /* si el texto se despliega, el video queda arriba */
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  overflow: hidden; /* recorta el video a las esquinas redondeadas */
+  box-shadow: var(--shadow-sm);
+}
+
+/* Caja 16:9 que contiene el video */
+.video-card__player {
+  aspect-ratio: 16 / 9;
+  background-color: var(--color-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+}
+
+.video-card__player iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.video-card__body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  padding: var(--space-lg);
+}
+
+.video-card__title {
+  font-family: var(--font-ui);
+  font-size: 1.75rem; /* 28px */
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--color-text);
+}
+
+.video-card__description {
+  font-size: var(--text-base);
+  line-height: 1.7;
+  color: var(--color-text-muted);
+  white-space: pre-line; /* respeta los saltos de línea (\n) del texto */
+}
+
+/* Descripción recortada: se ven solo las primeras líneas */
+.video-card__description--clamped {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 4; /* cantidad de líneas visibles antes del "Ver más" */
+  line-clamp: 4;
+  overflow: hidden;
+}
+
+/* Botón con aspecto de link */
+.video-card__toggle {
+  align-self: flex-start;
+  background: none;
+  border: none;
+  padding: 0;
+  font-family: var(--font-ui);
+  font-size: var(--text-base);
+  font-weight: 600;
+  color: var(--color-olive-dark);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.video-card__toggle:hover {
+  color: var(--color-bg-dark);
+}
+
+/* Tablet y celular: el texto pasa debajo del video */
+@media (max-width: 900px) {
+  .video-card {
+    grid-template-columns: 1fr;
+  }
+
+  .video-card__body {
+    padding: var(--space-md);
+  }
+
+  .video-card__title {
+    font-size: var(--text-xl);
+  }
+}
