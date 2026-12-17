@@ -110,8 +110,10 @@
 }
 
 .institutional-teamwork__box {
-  background-color: var(--color-bg-dark);
-  color: var(--color-white);
+  background-color: var(--color-white); /* antes: var(--color-bg-dark) */
+  color: var(--color-bg-dark); /* antes: var(--color-white) */
+  border: 1px solid var(--color-border); /* nueva */
+  box-shadow: var(--shadow-md);
   border-radius: var(--radius-lg);
   padding: var(--space-2xl) 0;
 }
@@ -126,7 +128,7 @@
 .institutional-teamwork__eyebrow {
   font-size: var(--text-base);
   font-style: italic;
-  color: var(--color-yellow);
+  color: var(--color-olive-dark);
   margin-bottom: var(--space-xs);
 }
 
@@ -155,7 +157,7 @@
   align-items: center;
   gap: var(--space-sm);
   padding: var(--space-sm) var(--space-md);
-  border: 1px solid rgba(255, 255, 255, 0.2);
+  border: 1px solid rgba(32, 35, 30, 0.2);
   border-radius: var(--radius-full);
   font-family: var(--font-ui);
   font-size: var(--text-lg);
@@ -165,12 +167,12 @@
   width: 22px;
   height: 22px;
   flex-shrink: 0;
-  color: var(--color-sage);
+  color: var(--color-olive);
 }
 
 /* ---- Compromiso ---- */
 .institutional-commitment {
-  padding: var(--space-2xl) 0; 
+  padding: var(--space-2xl) 0;
   background-color: var(--color-bg);
 }
 

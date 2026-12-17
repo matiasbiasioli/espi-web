@@ -4,8 +4,10 @@
 }
 
 .page-hero__box {
-  background-color: var(--color-bg-dark);
-  color: var(--color-white);
+  background-color: var(--color-white); /* antes: var(--color-bg-dark) */
+  color: var(--color-bg-dark); /* antes: var(--color-white) */
+  border: 1px solid var(--color-border); /* nueva */
+  box-shadow: var(--shadow-md);
   border-radius: var(--radius-lg);
   padding: var(--space-xl) 0;
 }
@@ -13,7 +15,7 @@
 .page-hero__eyebrow {
   font-size: 1.5rem;
   font-style: italic;
-  color: var(--color-yellow);
+  color: var(--color-olive-dark);
   margin-bottom: var(--space-xs);
 }
 
@@ -21,7 +23,7 @@
   font-family: var(--font-heading);
   font-size: var(--text-4xl);
   font-weight: 700;
-  color: var(--color-white);
+  color: var(--color-bg-dark);
 }
 
 @media (max-width: 768px) {
