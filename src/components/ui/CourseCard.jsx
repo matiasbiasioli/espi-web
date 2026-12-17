@@ -1,19 +1,9 @@
-import { TbMushroom, TbLeaf, TbYoga } from "react-icons/tb";
-import { MdSelfImprovement } from "react-icons/md";
-
+import { COURSE_ICONS } from "../../data/courseIcons";
 import Button from "./Button";
 import "./CourseCard.css";
 
-// El JSON guarda el nombre del ícono ("mushroom"), y acá se traduce al componente
-
-const ICONS = {
-  mushroom: TbMushroom,
-  leaves: TbLeaf,
-  meditation: MdSelfImprovement,
-};
-
 function CourseCard({ title, tag, description, icon }) {
-  const Icon = ICONS[icon];
+  const Icon = COURSE_ICONS[icon];
 
   return (
     <article className="course-card">

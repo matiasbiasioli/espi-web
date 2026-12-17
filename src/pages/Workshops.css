@@ -1,0 +1,154 @@
+.workshops-page {
+  padding: var(--space-2xl) 0;
+  background-color: var(--color-bg);
+}
+
+/* Introducción */
+.workshops-page__intro {
+  max-width: 800px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-xl);
+}
+
+.workshops-page__intro p {
+  font-size: var(--text-lg);
+  line-height: 1.7;
+  color: var(--color-text-muted);
+}
+
+/* Una tarjeta por propuesta */
+.workshops-page__list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+.workshop {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  padding: var(--space-xl);
+  scroll-margin-top: calc(var(--header-height) + var(--space-md));
+}
+
+/* La Microguía lleva el video al costado */
+.workshop--video {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: var(--space-xl);
+  align-items: start;
+}
+
+.workshop__head {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  margin-bottom: var(--space-md);
+}
+
+.workshop__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 64px;
+  height: 64px;
+  border-radius: var(--radius-full);
+  background-color: var(--color-yellow);
+  color: var(--color-bg-dark);
+}
+
+.workshop__icon svg {
+  width: 32px;
+  height: 32px;
+}
+
+.workshop__tag {
+  display: inline-block;
+  background-color: var(--color-yellow);
+  color: var(--color-bg-dark);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 2px var(--space-xs);
+  border-radius: var(--radius-sm);
+}
+
+.workshop__title {
+  font-family: var(--font-ui);
+  font-size: var(--text-2xl);
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--color-text);
+  margin-top: var(--space-xs);
+}
+
+.workshop__text p {
+  font-size: var(--text-lg);
+  line-height: 1.7;
+  color: var(--color-text-muted);
+  margin-bottom: var(--space-sm);
+}
+
+.workshop__text .btn {
+  margin-top: var(--space-sm);
+}
+
+/* Video */
+.workshop__video-label {
+  font-family: var(--font-ui);
+  font-size: var(--text-base);
+  font-weight: 600;
+  color: var(--color-olive-dark);
+  margin-bottom: var(--space-xs);
+}
+
+.workshop__player {
+  aspect-ratio: 16 / 9;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background-color: var(--color-border);
+}
+
+.workshop__player iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* Cierre */
+.workshops-page__closing {
+  max-width: 800px;
+  margin-top: var(--space-xl);
+  padding-top: var(--space-lg);
+  border-top: 1px solid var(--color-border);
+  font-size: var(--text-lg);
+  line-height: 1.7;
+  color: var(--color-text);
+}
+
+@media (max-width: 900px) {
+  .workshop--video {
+    grid-template-columns: 1fr;
+    gap: var(--space-lg);
+  }
+
+  .workshop {
+    padding: var(--space-lg);
+  }
+}
+
+@media (max-width: 480px) {
+  .workshop {
+    padding: var(--space-md);
+  }
+
+  .workshop__title {
+    font-size: var(--text-xl);
+  }
+}

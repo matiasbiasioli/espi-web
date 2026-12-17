@@ -4,11 +4,11 @@ import {
   LuStethoscope,
   LuUsers,
   LuHeartHandshake,
+  LuHandHeart,
 } from "react-icons/lu";
 
-
 export const SERVICES_INTRO =
-"En ESPI ofrecemos distintas propuestas de acompañamiento que integran la medicina, la psicoterapia y las prácticas de autocuidado. Cada servicio parte de una mirada integral de la salud, respetando las necesidades, los tiempos y el contexto de cada persona.";
+  "En ESPI ofrecemos distintas propuestas de acompañamiento que integran la medicina, la psicoterapia y las prácticas de autocuidado. Cada servicio parte de una mirada integral de la salud, respetando las necesidades, los tiempos y el contexto de cada persona.";
 
 export const SERVICES = [
   {
@@ -59,6 +59,16 @@ export const SERVICES = [
       "Ofrecemos un espacio de escucha y acompañamiento para personas que han atravesado experiencias significativas, trascendentales o estados no ordinarios de conciencia y necesitan elaborar lo vivido.",
       "El acompañamiento permite explorar los sentidos de la experiencia, reconocer su impacto emocional y encontrar maneras de integrarla a la vida cotidiana.",
       "Está dirigido tanto a personas que han atravesado estas experiencias en contextos terapéuticos como a quienes las han vivido fuera de ellos, sin que hayan formado parte de un proceso terapéutico previo.",
+    ],
+  },
+  {
+    id: "fin-de-vida",
+    title: "Acompañamiento en procesos de fin de vida",
+    icon: <LuHandHeart />,
+    description: [
+      "Un dispositivo de acompañamiento interdisciplinario destinado a personas que atraviesan enfermedades avanzadas o terminales y desean explorar la posibilidad de una experiencia terapéutica asistida con psicodélicos.",
+      "El proceso contempla una evaluación y un acompañamiento integral, respetando la situación clínica, los deseos y las necesidades de cada persona. Para ello, contamos con un equipo de profesionales que incluye médicos clínicos, psiquiatras, psicólogos y facilitadores con formación específica en esta temática.",
+      "Buscamos ofrecer un espacio de sostén, escucha y cuidado compasivo que contemple las dimensiones físicas, emocionales, vinculares y existenciales de esta etapa de la vida.",
     ],
   },
 ];

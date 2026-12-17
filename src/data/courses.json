@@ -1,23 +1,37 @@
 [
   {
-    "id": "microdosis-habitos",
-    "title": "Microdosis y hábitos",
+    "id": "taller-micro",
+    "title": "Taller grupal de Micro",
     "tag": "Taller",
-    "description": "Descripción",
-    "icon": "mushroom"
+    "icon": "mushroom",
+    "description": "Proponemos espacios de acompañamiento grupal para transitar procesos terapéuticos asistidos con microdosis, en entornos cuidados y con seguimiento profesional.",
+    "paragraphs": [
+      "Proponemos espacios de acompañamiento grupal para transitar procesos terapéuticos asistidos con microdosis, en entornos cuidados y con seguimiento profesional. Ofrecemos modalidades virtuales y presenciales, con encuentros semanales y cupos reducidos, que permiten sostener el trabajo grupal sin perder de vista las necesidades individuales de cada participante.",
+      "Cada proceso comienza con una entrevista individual para conocer las necesidades y objetivos de cada persona. Luego, se desarrollan 8 encuentros grupales semanales, en los que se recorren las distintas etapas del proceso, integrando herramientas de reflexión, autoexploración y seguimiento.",
+      "Nuestra propuesta se centra en el dispositivo de acompañamiento terapéutico: la preparación, el seguimiento y la integración del proceso. No consiste en la provisión o comercialización de sustancias."
+    ]
   },
   {
-    "id": "meditacion-vida-cotidiana",
-    "title": "Meditación y vida cotidiana",
+    "id": "taller-macro",
+    "title": "Talleres de intensificación con macrodosis",
     "tag": "Taller",
-    "description": "Descripción",
-    "icon": "meditation"
+    "icon": "leaves",
+    "description": "Un espacio de acompañamiento destinado a grupos ya constituidos que desean profundizar su proceso compartido a través de una experiencia terapéutica asistida con macrodosis.",
+    "paragraphs": [
+      "Un espacio de acompañamiento destinado a grupos ya constituidos que desean profundizar su proceso compartido a través de una experiencia terapéutica asistida con macrodosis.",
+      "Está pensado para grupos que ya transitan un espacio terapéutico, de aprendizaje o de encuentro, y que desean explorar esta posibilidad junto a sus propios integrantes, sin necesidad de incorporarse a un nuevo grupo.",
+      "La propuesta contempla distintas etapas: entrevistas iniciales, preparación grupal, acompañamiento durante la experiencia e integración posterior. Todo el recorrido se desarrolla con el acompañamiento de profesionales y facilitadores con formación específica, atendiendo a las necesidades y particularidades de cada grupo."
+    ]
   },
   {
-    "id": "macrodosis-terapeutica",
-    "title": "Macrodosis terapéutica",
-    "tag": "Taller",
-    "description": "Descripción",
-    "icon": "leaves"
+    "id": "microguia",
+    "title": "Microguía",
+    "tag": "Guía",
+    "icon": "guide",
+    "youtubeId": "UlfKnjrzh2I",
+    "description": "Una guía de acompañamiento para quienes desean conocer y profundizar en los procesos terapéuticos con microdosis.",
+    "paragraphs": [
+      "Una guía de acompañamiento para quienes desean conocer y profundizar en los procesos terapéuticos con microdosis. A través de 8 videos, recorremos los principales aspectos de este proceso: sus fundamentos, preparación, desarrollo, cuidados e integración. La propuesta se complementa con un libro digital en formato PDF, que reúne y amplía la información presentada, y con acceso a una biblioteca de recursos y materiales sobre temáticas relacionadas."
+    ]
   }
 ]
