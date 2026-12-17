@@ -1,4 +1,9 @@
-import { LuCircleCheck } from "react-icons/lu";
+import {
+  LuCircleCheck,
+  LuEar,
+  LuHeartHandshake,
+  LuShieldCheck,
+} from "react-icons/lu";
 import PageHero from "../components/sections/PageHero";
 import Button from "../components/ui/Button";
 import "./Institutional.css";
@@ -28,6 +33,13 @@ const TEAMWORK = [
   "Ateneos",
   "Supervisiones",
   "Actualización permanente",
+];
+
+// Las tres palabras de la frase principal, destacadas
+const COMMITMENT_WORDS = [
+  { word: "Escuchada", Icon: LuEar },
+  { word: "Acompañada", Icon: LuHeartHandshake },
+  { word: "Respetada", Icon: LuShieldCheck },
 ];
 
 function Institutional() {
@@ -91,22 +103,44 @@ function Institutional() {
         </div>
       </section>
 
-      {/* Compromiso */}
+            {/* Compromiso: frase grande, tres palabras destacadas y el cierre */}
       <section className="institutional-commitment">
         <div className="container">
           <div className="institutional-commitment__box">
-            <p className="institutional-commitment__lead">
-              Nuestro compromiso es ofrecer un espacio de cuidado donde cada
-              persona pueda sentirse escuchada, acompañada y respetada en su
-              singularidad. Buscamos favorecer procesos de cambio y aprendizaje,
-              promoviendo una participación activa en el cuidado de la propia
-              salud.
+            <p className="institutional-commitment__eyebrow">
+              Nuestro compromiso
             </p>
-            <p className="institutional-commitment__text">
-              Seguimos construyendo este camino con curiosidad, compromiso y
-              apertura, buscando nuevas formas de acompañar a las personas y de
-              promover una salud más consciente, participativa e integral.
+            <p className="institutional-commitment__statement">
+              Ofrecer un espacio de cuidado donde cada persona pueda sentirse
+              escuchada, acompañada y respetada en su singularidad.
             </p>
+
+            <ul className="institutional-commitment__words">
+              {COMMITMENT_WORDS.map(({ word, Icon }) => (
+                <li key={word}>
+                  <span className="institutional-commitment__icon" aria-hidden="true">
+                    <Icon />
+                  </span>
+                  {word}
+                </li>
+              ))}
+            </ul>
+
+            <div className="institutional-commitment__more">
+              <p>
+                Buscamos favorecer procesos de cambio y aprendizaje,
+                promoviendo una participación activa en el cuidado de la propia
+                salud.
+              </p>
+              <p>
+                Seguimos construyendo este camino con{" "}
+                <mark className="institutional-commitment__mark">
+                  curiosidad, compromiso y apertura
+                </mark>
+                , buscando nuevas formas de acompañar a las personas y de
+                promover una salud más consciente, participativa e integral.
+              </p>
+            </div>
           </div>
         </div>
       </section>

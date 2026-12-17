@@ -15,7 +15,8 @@
 }
 
 .btn--primary:hover {
-  background-color: var(--color-white);
+  background-color: var(--color-bg-dark); /* antes: var(--color-white) */
+  color: var(--color-white);              /* nuevo: el texto pasa a blanco */
 }
 .btn--outline.btn--lg {
   padding: 0.75rem 2rem;     /* 12px arriba/abajo, 32px a los costados */

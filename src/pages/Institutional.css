@@ -177,26 +177,113 @@
 }
 
 .institutional-commitment__box {
-  background-color: var(--color-yellow);
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-md);
   border-radius: var(--radius-lg);
   padding: var(--space-xl);
-  max-width: 900px;
-  margin-inline: auto;
 }
 
-.institutional-commitment__lead {
-  font-family: var(--font-display);
-  font-style: normal; /* antes: italic */
-  font-weight: 500;
-  font-size: var(--text-xl);
-  color: var(--color-bg-dark);
-  line-height: 1.5; /* antes: 1.4 */
+/* Rótulo con una raya corta adelante */
+.institutional-commitment__eyebrow {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  font-size: var(--text-base);
+  font-style: italic;
+  color: var(--color-olive-dark);
   margin-bottom: var(--space-md);
 }
 
-.institutional-commitment__text {
-  font-size: var(--text-lg); /* antes: var(--text-base) */
+.institutional-commitment__eyebrow::before {
+  content: "";
+  width: 32px;
+  height: 2px;
+  background-color: var(--color-olive-dark);
+}
+
+/* Frase principal grande en Playfair */
+.institutional-commitment__statement {
+  max-width: 1000px;
+  font-family: var(--font-display);
+  font-size: clamp(1.75rem, 3vw, 2.75rem);
+  font-weight: 500;
+  line-height: 1.25;
   color: var(--color-bg-dark);
+}
+
+/* Las tres palabras destacadas */
+.institutional-commitment__words {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-md);
+  margin: var(--space-lg) 0;
+}
+
+.institutional-commitment__words li {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  padding: var(--space-sm) var(--space-md);
+  background-color: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  color: var(--color-bg-dark);
+}
+
+.institutional-commitment__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-full);
+  background-color: var(--color-yellow);
+  color: var(--color-bg-dark);
+}
+
+.institutional-commitment__icon svg {
+  width: 24px;
+  height: 24px;
+}
+
+/* El resto del texto, en dos columnas */
+.institutional-commitment__more {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-xl);
+  padding-top: var(--space-lg);
+  border-top: 1px solid var(--color-border);
+}
+
+.institutional-commitment__more p {
+  font-size: var(--text-lg);
+  line-height: 1.7;
+  color: var(--color-text-muted);
+}
+
+/* Marcador amarillo, igual que "humano." en el Hero */
+.institutional-commitment__mark {
+  background: linear-gradient(transparent 60%, var(--color-yellow) 60%);
+  color: var(--color-bg-dark);
+  font-weight: 500;
+  padding: 0 2px;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+@media (max-width: 900px) {
+  .institutional-commitment__words {
+    grid-template-columns: 1fr;
+  }
+
+  .institutional-commitment__more {
+    grid-template-columns: 1fr;
+    gap: var(--space-md);
+  }
 }
 
 /* ---- CTA ---- */

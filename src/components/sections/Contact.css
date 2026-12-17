@@ -1,6 +1,6 @@
 .contact {
-  background-color: var(--color-bg-dark);
-  color: var(--color-white);
+  background-color: var(--color-bg);
+  color: var(--color-bg-dark);
   padding: var(--space-2xl) 0;
 }
 
@@ -14,7 +14,7 @@
 .contact__eyebrow {
   font-size: var(--text-sm);
   font-style: italic;
-  color: var(--color-yellow);
+  color: var(--color-olive-dark);
   margin-bottom: var(--space-sm);
 }
 
@@ -22,13 +22,13 @@
   font-family: var(--font-heading);
   font-size: var(--text-3xl);
   font-weight: 700;
-  color: var(--color-white);
+  color: var(--color-bg-dark);
   margin-bottom: var(--space-md);
 }
 
 .contact__copy {
   font-size: var(--text-base);
-  color: var(--color-white);
+  color: var(--color-bg-dark);
   opacity: 0.85;
   margin-bottom: var(--space-lg);
   max-width: 420px;
@@ -46,7 +46,7 @@
   gap: var(--space-sm);
   width: fit-content;
   font-size: var(--text-lg);
-  color: var(--color-white);
+  color: var(--color-bg-dark);
   transition: color 0.2s ease;
 }
 
@@ -57,7 +57,7 @@
   justify-content: center;
   width: 44px;
   height: 44px;
-  border: 1px solid rgba(255, 255, 255, 0.25);
+  border: 1px solid rgba(32, 35, 30, 0.25);
   border-radius: var(--radius-full);
   transition:
     background-color 0.2s ease,
@@ -72,7 +72,7 @@
 
 /* Al pasar el mouse, el círculo se rellena de amarillo */
 .contact__link:hover {
-  color: var(--color-yellow);
+  color: var(--color-olive-dark);
 }
 
 .contact__link:hover .contact__link-icon {
@@ -83,8 +83,9 @@
 
 /* ---- Formulario minimalista ---- */
 .contact__form {
-  background-color: rgba(255, 255, 255, 0.04);
-  border: 1px solid rgba(255, 255, 255, 0.1);
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-md);
   border-radius: var(--radius-lg);
   padding: var(--space-xl) var(--space-lg);
   display: flex;
@@ -106,7 +107,7 @@
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  color: var(--color-yellow);
+  color: var(--color-olive-dark);
 }
 
 .contact__form input,
@@ -114,10 +115,10 @@
 .contact__form textarea {
   font-family: var(--font-body);
   font-size: var(--text-base);
-  color: var(--color-white);
+  color: var(--color-bg-dark);
   background-color: transparent;
   border: none;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+  border-bottom: 1px solid rgba(32, 35, 30, 0.25);
   border-radius: 0;
   padding: var(--space-xs) 2px;
   transition: border-color 0.25s ease;
@@ -125,29 +126,29 @@
 
 .contact__form input::placeholder,
 .contact__form textarea::placeholder {
-  color: rgba(255, 255, 255, 0.35);
+  color: rgba(32, 35, 30, 0.4);
 }
 
 .contact__form input:focus,
 .contact__form select:focus,
 .contact__form textarea:focus {
   outline: none;
-  border-bottom-color: var(--color-yellow);
+  border-bottom-color: var(--color-olive-dark);
 }
 
 /* El <select> nativo no hereda bien los estilos de fondo/flecha, lo ajustamos */
 .contact__form select {
   appearance: none;
   -webkit-appearance: none;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23FFD21A' stroke-width='1.5'/%3E%3C/svg%3E");
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%234f5f3b' stroke-width='1.5'/%3E%3C/svg%3E");
   background-repeat: no-repeat;
   background-position: right 4px center;
   padding-right: var(--space-lg);
 }
 
 .contact__form select option {
-  background-color: var(--color-bg-dark);
-  color: var(--color-white);
+  background-color: var(--color-white);
+  color: var(--color-bg-dark);
 }
 
 .contact__form textarea {
@@ -160,17 +161,23 @@
   margin-top: var(--space-xs);
 }
 
+/* El hover blanco de siempre desaparecería sobre la tarjeta blanca */
+.contact__form .btn--primary:hover {
+  background-color: var(--color-bg-dark);
+  color: var(--color-white);
+}
+
 .contact__feedback {
   font-size: var(--text-sm);
   text-align: center;
 }
 
 .contact__feedback--success {
-  color: #6ee7b7;
+  color: #1a7a4c;
 }
 
 .contact__feedback--error {
-  color: #fca5a5;
+  color: #c0392b;
 }
 
 @media (max-width: 768px) {
