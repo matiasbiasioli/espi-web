@@ -17,23 +17,22 @@ const SERVICE_ITEMS = SERVICES.map(({ id, title, icon, description }) => ({
 
 const PROCESS_STEPS = [
   {
-    title: "Admisión personalizada",
+    title: "Entrevista inicial",
     description:
-      "Evaluamos tus necesidades para orientarte con el equipo más adecuado.",
+      "Exploración del motivo de consulta, necesidades, expectativas y objetivos. Este primer encuentro nos permite comprender tu situación y orientarte sobre las propuestas disponibles",
   },
   {
-    title: "Evaluación",
-    description: "[Lorem ipsum — descripción.]",
+    title: "Diseño de recorrido",
+    description: "Construir una propuesta de acompañamiento acorde a tus necesidades, posibilidades y contexto, identificando las herramientas y modalidades más adecuadas para vos.",
   },
   {
-    title: "Plan de acompañamiento",
-    description:
-      "[Lorem ipsum — descripción.]",
+    title: "Acompañamiento integral",
+    description: "Transitar el recorrido acordado con seguimiento profesional, integrando distintas herramientas y revisando las estrategias a medida que tus necesidades evolucionan.",
   },
 ];
 
 const FAQ_ITEMS = [
-  { question: "¿Cuánto dura un proceso?", answer: "[Respuesta]" },
+  { question: "¿Cuánto dura un proceso?", answer: "Los procesos de acompañamiento suelen ser de corta duración, con una extensión aproximada de entre 8 y 12 semanas, mediante encuentros semanales. De todos modos, la duración puede variar según las necesidades, los objetivos y el recorrido de cada persona. Por eso, cada proceso se adapta de manera individual, respetando sus tiempos y particularidades."},
   {
     question: "¿Es presencial u online?",
     answer: "Podés elegir la modalidad que mejor se adapte a vos",
