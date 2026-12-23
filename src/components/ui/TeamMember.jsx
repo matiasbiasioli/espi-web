@@ -21,8 +21,8 @@ function TeamMember({ name, role, badge, bio, image, grayscale, reverse }) {
       </div>
 
       <div className="team-member__text">
-        <span className="team-member__badge">{badge}</span>
-        <h2 className="team-member__name">{name}</h2>
+        {badge && <span className="team-member__badge">{badge}</span>}
+        <h3 className="team-member__name">{name}</h3>
         <p className="team-member__role">{role}</p>
         {bio.map((paragraph) => (
           <p className="team-member__bio" key={paragraph}>

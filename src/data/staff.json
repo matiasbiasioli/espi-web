@@ -1,0 +1,58 @@
+[
+  {
+    "id": "integrante-1",
+    "name": "Camila Porcel de Peralta",
+    "role": "Psicóloga, especialista en TCC y terapias contextuales. Persepctiva de género y salúd menstrual",
+    "image": "1.webp",
+    "bio": ["Lic. en Psicología. Su formación se centra en el análisis funcional de la conducta, la terapia cognitivo conductual y contextual, la psicoterapia centrada en la compasión (CFT) y mindfulness. Además, se especializó en psicoterapia asistida con psicodélicos, articulando la terapia basada en evidencia con la psilocibina como recurso clínico y transformador. Desde hace años acompaña procesos terapéuticos desde una mirada integral, trabaja con perspectiva de género y se interesa especialmente por las experiencias de las personas menstruantes a lo largo del ciclo, que aborda como herramienta de autoconocimiento, regulación emocional y conexión con el cuerpo."]
+  },
+  {
+    "id": "integrante-2",
+    "name": "Gonzalo Bernabó",
+    "role": "Psicólogo y Músico",
+    "image": "2.webp",
+    "bio": ["Psicólogo de la Universidad de Buenos Aires y músico formado en el ISFDA de Chubut y en el Conservatorio Dramático y Musical Dr Carlos Campos, en Sao Paulo, Brasil. Cofundador del Centro Terapéutico Mandala, en El Bolsón, dedicado a la atención integral de niñes y adolescentes con necesidades especiales. Trabajó en varias escuelas de orientación antroposófica como terapeuta y profesor de música. Realizó cursos de Mindfulness y meditación Vispassana. Además, durante 6 años se dedicó a viajar adentrándose en el conocimiento de plantas maestras y ceremonias ancestrales. En México, fue ayudante de ceremonias en el centro integral Zubuya donde se llevaban a cabo temazcales, tomas de peyote y ayahuasca. Hoy continúa sus trabajos como músico, profesor y psicólogo."]
+  },
+  {
+    "id": "integrante-3",
+    "name": "Álvaro Rafaldi",
+    "role": "Psicólogo, especialista en consumos problemáticos",
+    "image": "3.webp",
+    "bio": ["Álvaro Rafaldi es psicólogo egresado de la UBA. Realizó una residencia en el Hospital General Dr. César Milstein y cuenta con una especialización en psicología clínica realizada en la UBA. Se dedicó durante años y se especializa en consumos problemáticos, habiendo realizado múltiples intervenciones en jornadas y congresos referidos a la temática. Trabaja hace más de 10 años en la guardia del Hospital Nacional Especializado en salud mental y adicciones Lic. Laura Bonaparte, donde se desempeña de forma interdisciplinaria atendiendo todo tipo de patologías del consumo, desde una perspectiva de Reducción de Riesgos y Daños."]
+  },
+  {
+    "id": "integrante-4",
+    "name": "Adriana González Loza",
+    "role": "Psicóloga",
+    "image": "4.webp",
+    "bio": ["Lic. y Prof. en Psicología (UBA). Cuenta con 28 años de trayectoria profesional y más de 15 años como Analista Bioenergética con certificación internacional. Es docente en el Instituto Argentino de Análisis Bioenergético. Su formación incluye Psicología Transpersonal, Psicoterapia asistida con psicodélicos y uso de adaptógenos. También es docente del Método Frida Kaplan para el embarazo y nacimiento eutónico. Desarrolla talleres de exploración psicocorporal para mujeres y se interesa especialmente por los procesos y experiencias de las mujeres a lo largo de la vida, en particular la etapa de la menopausia."]
+  },
+  {
+    "id": "integrante-5",
+    "name": "Leticia Polosecki",
+    "role": "Psicóloga, certificada en análisis bioenergético y educación somática",
+    "image": "5.webp",
+    "bio": ["Licenciada en Psicología egresada de la Universidad de Buenos Aires (UBA). Cuenta con 20 años de experiencia clínica, es Terapeuta Certificada en Análisis Bioenergético (International Institute for Bioenergetic Analysis) y docente en el Instituto Argentino de Análisis Bioenergético. Su formación incluye Biosíntesis, Educación Somática y Terapias Asistidas con Psicodélicos. En la actualidad se desempeña como terapeuta psicocorporal y coordina espacios terapéuticos y de exploración somática, grupales e individuales. Su práctica busca una mirada integral de la persona, articulando la salud, el arte y el movimiento."]
+  },
+  {
+    "id": "integrante-6",
+    "name": "Florencia Camodeca",
+    "role": "Psicóloga con experiencia clínica en adultos y adolescentes",
+    "image": "6.webp",
+    "bio": ["Licenciada en Psicología, egresada de la Universidad de Buenos Aires. Su recorrido parte de la teoría psicoanalítica, con un enfoque contemporáneo. Aborda el sufrimiento subjetivo a través del trabajo con el inconsciente, concibiendo la clínica como una lectura del caso por caso. Apuesta por un saber en movimiento, se formó en el uso terapéutico de la microdosificación y los adaptógenos, desde donde brinda acompañamientos individuales y grupales. Cuenta con experiencia clínica en el ámbito hospitalario de la salud pública y en la práctica privada actual, donde  atiende a adolescentes y adultos/as."]
+  },
+  {
+    "id": "integrante-7",
+    "name": "Lucas Ismael Castro",
+    "role": "Psicólogo clínico e institucional con perspectiva gestáltica",
+    "image": "7.webp",
+    "bio": ["Lic. En psicología egresado de la UBA, terapeuta gestáltico con base psicoanalítica. Con 10 años en salud mental comunitaria, trabajó en el Hospital Borda y Moyano. Acompaña organizaciones, grupos y emprendimientos. Formado en terapias asistidas con psicodélicos y en el uso y cultivo de hongos adaptógenos (equipo de @ZorraConFlor), entiende el cuidado, el tiempo y el sostén como campo donde la vida crece. Su práctica articula clínica (individual y grupal), comunidad y organizaciones desde una perspectiva de derechos, el contacto y el aquí y ahora como formas de construir identidades diversas."]
+  },
+  {
+    "id": "integrante-8",
+    "name": "Juan Alesandro",
+    "role": "Psicólogo y Psicoterapeuta orientado a adolescentes",
+    "image": "8.webp",
+    "bio": ["Es psicólogo clínico, egresado de la Universidad del Salvador, especialista en Logoterapia y Análisis Existencial. Se formó en terapia asistida con psicodélicos y continúa su formación en Psicoanálisis Relacional. Su práctica parte de una concepción integral del ser humano, en la que la historia personal, los vínculos, la experiencia corporal y la búsqueda de sentido son dimensiones inseparables. Le interesa explorar los patrones que organizan la experiencia y condicionan la manera de vivir, vincularse y afrontar el sufrimiento, promoviendo un espacio de encuentro, reflexión y transformación subjetiva."]
+  }
+]

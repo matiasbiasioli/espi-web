@@ -8,3 +8,17 @@
   font-size: var(--text-lg);
   color: var(--color-text-muted);
 }
+
+.team-page__heading {
+  font-family: var(--font-heading);
+  font-size: var(--text-3xl);
+  font-weight: 500;
+  color: var(--color-text);
+  margin-bottom: var(--space-md);
+}
+
+/* La segunda sección se separa de la primera con una línea */
+.team-page--staff {
+  padding-top: var(--space-2xl);
+  border-top: 1px solid var(--color-border);
+}
