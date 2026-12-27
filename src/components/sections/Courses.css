@@ -30,6 +30,14 @@
   margin-top: var(--space-lg);
 }
 
+.contact__honeypot {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
 @media (max-width: 900px) {
   .courses__grid {
     grid-template-columns: repeat(2, 1fr);

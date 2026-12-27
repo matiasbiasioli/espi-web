@@ -35,6 +35,7 @@ const INITIAL_FORM = {
   nombre: "",
   email: "",
   mensaje: "",
+  sitio_web: "", // campo miel
 };
 
 function Contact() {
@@ -57,7 +58,9 @@ function Contact() {
         body: JSON.stringify(formData),
       });
 
-      if (!response.ok) throw new Error("Error en el envío");
+      // Lee la respuesta del PHP. Si no es JSON (por ejemplo, la página de inicio), tira error
+      const data = await response.json();
+      if (!response.ok || !data.ok) throw new Error("Error en el envío");
 
       setStatus("success");
       setFormData(INITIAL_FORM);
@@ -130,6 +133,21 @@ function Contact() {
               required
             />
           </label>
+
+          {/* Campo trampa: las personas no lo ven; los bots lo completan */}
+          <div className="contact__honeypot" aria-hidden="true">
+            <label>
+              No completar este campo
+              <input
+                type="text"
+                name="sitio_web"
+                value={formData.sitio_web}
+                onChange={handleChange}
+                tabIndex={-1}
+                autoComplete="off"
+              />
+            </label>
+          </div>
 
           <Button
             type="submit"
